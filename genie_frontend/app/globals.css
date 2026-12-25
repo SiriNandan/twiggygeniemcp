@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+:root[data-theme="light"] {
+  --font-display: "Fraunces";
+  --font-sans: "Plus Jakarta Sans";
+  /* Light Mode — Sunlit Tiffin */
+  --rgb-cream: 255 251 244;     /* #FFFBF4 Cardamom Cream */
+  --rgb-semolina: 244 235 220;  /* #F4EBDC Toasted Semolina */
+  --rgb-ink: 36 25 20;          /* #241914 Tamarind Ink */
+  --rgb-chilli: 200 67 31;      /* #C8431F Kashmiri Chilli */
+  --rgb-turmeric: 232 155 30;   /* #E89B1E Turmeric Marigold */
+  --rgb-curry: 31 122 76;       /* #1F7A4C Curry Leaf */
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  /* Dark Mode — Midnight Tandoor */
+  --rgb-cream: 22 17 15;        /* #16110F Roasted Clove Canvas */
+  --rgb-semolina: 37 29 24;     /* #251D18 Warm Earthenware Surface */
+  --rgb-ink: 247 239 229;       /* #F7EFE5 Basmati Ivory Text */
+  --rgb-chilli: 242 116 73;     /* #F27449 Warm Saffron Chilli */
+  --rgb-turmeric: 245 180 59;   /* #F5B43B Golden Turmeric */
+  --rgb-curry: 62 207 132;      /* #3ECF84 Fresh Curry Mint */
+  color-scheme: dark;
+}
+
+body {
+  background-color: rgb(var(--rgb-cream));
+  color: rgb(var(--rgb-ink));
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

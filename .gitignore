@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables & local secrets
+.env
+.env.local
+genie_frontend/.env.local
+*.db
+*.sqlite
+*.sqlite3
+
+# SDD scratch ledger
+.superpowers/
+
+# Raw downloaded archive (dataset/ holds the clean canonical files)
+1797832421911-twiggy_genie_v1.zip
+1797832421911-twiggy_genie_v1/
+
+# Frontend build artifacts
+genie_frontend/node_modules/
+genie_frontend/.next/
+genie_frontend/out/
+node_modules/
+.DS_Store
+Thumbs.db
